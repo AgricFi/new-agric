@@ -54,3 +54,43 @@ form input, form textarea { width:100%; padding:10px; border-radius:6px; border:
     height: 50px;
     width: 50px;
 }
+
+/* Responsive fixes */
+@media (max-width: 768px) {
+  .site-header .container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  nav.main-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  .hero h2 {
+    font-size: 1.4rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .cta-row {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .brief .flow {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+}
